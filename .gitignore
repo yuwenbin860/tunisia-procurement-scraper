@@ -1,0 +1,22 @@
+# Secrets / config (never commit real credentials)
+.env
+config.yaml
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Scraped data (regenerated, large, not source)
+*.xlsx
+*.csv
+sample_response.json
+*.sqlite
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
